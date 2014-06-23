@@ -5,6 +5,7 @@ This page is to be clear about the statuses of the Traveling System( boats, ferr
 BOATS:
 
 * MISSING: on ciptibia you can say to a boat npc "kick" and he will kick you from the boat. We can do it with a function in the StdModule.
+* MISSING OR WRONG: keywords from npc( like passage, job, etc ).
 
 FERRIES:
 
