@@ -11,7 +11,8 @@ BOATS:
 * MISSING NPC: Maris on Mistrock( Npc and script ).
 * MISSING NPC: Junkar( only available on Awash World change, not implemented yet ).
 * WRONG: NPC Dalbrect should only let your travel if you do the Family Brooch quest, actually he travel you without cheking anything.
-
+* MISSING: NPC Karith only should travel to another cities if player has the quest Searoutes around Yalahar Quest.
+* WRONG: Player only should go to yalahar with  The Way to Yalahar Quest.
 
 FERRIES:
 
