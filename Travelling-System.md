@@ -1,0 +1,13 @@
+WIP
+
+This page is to be clear about the statuses of the Traveling System( boats, ferries, magic carpets, wagons, steam ships, sea turtles, dog sleg, etc ) in this datapack, its includes magic carpet and other type of boats.
+
+BOATS:
+
+* MISSING: on ciptibia you can say to a boat npc "kick" and he will kick you from the boat. We can do it with a function in the StdModule.
+
+FERRIES:
+
+* MISSING: Buddel should be random and take the dwarven ring, actually he is like any travel npc, without any RPG.
+
+* MISSING: Port Hope npcs do not do anything if you say "passage".
