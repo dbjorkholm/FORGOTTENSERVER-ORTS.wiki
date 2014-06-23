@@ -8,6 +8,9 @@ BOATS:
 
 * MISSING: on ciptibia you can say to a boat npc "kick" and he will kick you from the boat. We can do it with a function in the StdModule.
 * MISSING OR WRONG: keywords from npc( like passage, job, etc ).
+* MISSING NPC: Maris on Mistrock( Npc and script ).
+* MISSING NPC: Junkar( only available on Awash World change, not implemented yet ).
+* WRONG: NPC Dalbrect should only let your travel if you do the Family Brooch quest, actually he travel you without cheking anything.
 
 
 FERRIES:
