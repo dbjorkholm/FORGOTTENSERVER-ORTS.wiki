@@ -2,10 +2,13 @@ WIP
 
 This page is to be clear about the statuses of the Traveling System( boats, ferries, magic carpets, wagons, steam ships, sea turtles, dog sleg, etc ) in this datapack, its includes magic carpet and other type of boats.
 
+* EVERYTHING: Using metatables, not compat functions( WIP ).
+
 BOATS:
 
 * MISSING: on ciptibia you can say to a boat npc "kick" and he will kick you from the boat. We can do it with a function in the StdModule.
 * MISSING OR WRONG: keywords from npc( like passage, job, etc ).
+
 
 FERRIES:
 
