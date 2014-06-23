@@ -9,7 +9,7 @@ BOATS:
 * MISSING: on ciptibia you can say to a boat npc "kick" and he will kick you from the boat. We can do it with a function in the StdModule.
 * MISSING OR WRONG: keywords from npc( like passage, job, etc ).
 * MISSING NPC: Maris on Mistrock( Npc and script ).
-* MISSING NPC: Junkar( only available on Awash World change, not implemented yet ).
+
 * WRONG: NPC Dalbrect should only let your travel if you do the Family Brooch quest, actually he travel you without cheking anything.
 * MISSING: NPC Karith only should travel to another cities if player has the quest Searoutes around Yalahar Quest.
 * WRONG: Player only should go to yalahar with  The Way to Yalahar Quest.
@@ -23,4 +23,29 @@ FERRIES:
 
 * MISSING NPC: Ferryman Kamil( travel to Meluna, not yet implemented ).
 
+SEA TURTLES:
 
+Not working!
+
+STEAM SHIPS:
+
+* MISSING NPC: Junkar( only available on Awash World change, not implemented yet ).
+* NOTKNOWN: If the price are correct.
+
+DOG SLEG:
+
+Not known if works or not.
+
+* WRONG: Should only work if player has a ham and have done the Barbarian Test Quest till mission 5.
+
+*
+
+WAGONS:
+
+Not known if works or not.
+
+HORSE STATION:
+
+Not known if works or not.
+
+See: http://tibia.wikia.com/wiki/Horse_Station
