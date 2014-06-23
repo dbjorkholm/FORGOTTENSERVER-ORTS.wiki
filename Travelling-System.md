@@ -10,4 +10,8 @@ FERRIES:
 
 * MISSING: Buddel should be random and take the dwarven ring, actually he is like any travel npc, without any RPG.
 
-* MISSING: Port Hope npcs do not do anything if you say "passage".
+* MISSING: Port Hope npcs( Imbul, Lorek, Old Adall ) do not do anything if you say "passage"( they should travel you to another part of port hope, and lorek can take you to another things if you have the rank Ranger in Paw & fur ).
+
+* MISSING NPC: Ferryman Kamil( travel to Meluna, not yet implemented ).
+
+
