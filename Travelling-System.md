@@ -48,4 +48,10 @@ HORSE STATION:
 
 Not known if works or not.
 
+The Gnomish Crystal Teleport System:
+
 See: http://tibia.wikia.com/wiki/Horse_Station
+
+
+
+see: http://tibia.wikia.com/wiki/GCTS
