@@ -1,6 +1,6 @@
 WIP
 
-This page is to be clear about the statuses of the Traveling System( boats, ferries, magic carpets, wagons, steam ships, sea turtles, dog sleg, etc ) in this datapack, its includes magic carpet and other type of boats.
+This page is to be clear about the statuses of the Traveling System( boats, ferries, magic carpets, wagons, steam ships, sea turtles, dog sleg, etc ) in this datapack.
 
 * EVERYTHING: Using metatables, not compat functions( WIP ).
 
@@ -9,13 +9,13 @@ BOATS:
 * FEATURE: Choose if it should be free or paid( not yet implemented ).
 * FEATURE: Basic keywords( like job, ship and passage )( not yet implemented ).
 * FEATURE: kick command( like ciptibia, the boat captain will kick the player from the boat )( not yet implemented ).
+* FEATURE: Everything using metatables( not yet implemented ).
 
-* MISSING: on ciptibia you can say to a boat npc "kick" and he will kick you from the boat. We can do it with a function in the StdModule.
-* MISSING OR WRONG: keywords from npc( like passage, job, etc ).
+
 * MISSING NPC: Maris on Mistrock( Npc and script ).
 
 * WRONG: NPC Dalbrect should only let your travel if you do the Family Brooch quest, actually he travel you without cheking anything.
-* MISSING: NPC Karith only should travel to another cities if player has the quest Searoutes around Yalahar Quest.
+* WRONG: NPC Karith only should travel to another cities if player has the quest Searoutes around Yalahar Quest.
 * WRONG: Player only should go to yalahar with  The Way to Yalahar Quest.
 WRONG: NPC Captain Waverider only should travel player to Meriana if he does Eleonore quest, and should only travel to Nargor if he does Meriana Quest ).
 
