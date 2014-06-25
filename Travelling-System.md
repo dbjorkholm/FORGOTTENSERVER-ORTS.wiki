@@ -10,6 +10,8 @@ BOATS:
 * FEATURE: Basic keywords( like job, ship and passage )( not yet implemented ).
 * FEATURE: kick command( like ciptibia, the boat captain will kick the player from the boat )( not yet implemented ).
 * FEATURE: Everything using metatables( not yet implemented ).
+* FEATURE: Boats are only for Premium Players( so, premium = true on stdModule.travel )( WIP ).
+
 
 
 * MISSING NPC: Maris on Mistrock( Npc and script ).
