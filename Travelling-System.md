@@ -7,6 +7,8 @@ This page is to be clear about the statuses of the Traveling System( boats, ferr
 BOATS:
 
 * FEATURE: Choose if it should be free or paid( not yet implemented ).
+* FEATURE: Basic keywords( like job, ship and passage )( not yet implemented ).
+* FEATURE: kick command( like ciptibia, the boat captain will kick the player from the boat )( not yet implemented ).
 
 * MISSING: on ciptibia you can say to a boat npc "kick" and he will kick you from the boat. We can do it with a function in the StdModule.
 * MISSING OR WRONG: keywords from npc( like passage, job, etc ).
