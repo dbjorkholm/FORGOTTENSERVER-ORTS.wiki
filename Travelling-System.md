@@ -19,7 +19,8 @@ BOATS:
 * WRONG: NPC Dalbrect should only let your travel if you do the Family Brooch quest( quest not yet implemented ), actually he travel you without cheking anything.
 * WRONG: NPC Karith only should travel to another cities if player has the quest Searoutes around Yalahar Quest( quest not yet implemented ).
 * WRONG: Player only should go to yalahar with  The Way to Yalahar Quest( quest not yet implemented ).
-WRONG: NPC Captain Waverider only should travel player to Meriana if he does Eleonore quest( quest not yet implemented ), and should only travel to Nargor if he does Meriana Quest( quest not yet implemented ) ).
+
+* WRONG: NPC Captain Waverider only should travel player to Meriana if he does Eleonore quest( quest not yet implemented ), and should only travel to Nargor if he does Meriana Quest( quest not yet implemented ) ).
 
 FERRIES:
 
