@@ -6,6 +6,8 @@ This page is to be clear about the statuses of the Traveling System( boats, ferr
 
 BOATS:
 
+Check this to know the NPCs: http://www.tibiawiki.com.br/wiki/Barcos
+
 * FEATURE: Choose if it should be free or paid( not yet implemented ).
 * FEATURE: Basic keywords( like job, ship and passage )( not yet implemented ).
 * FEATURE: kick command( like ciptibia, the boat captain will kick the player from the boat )( not yet implemented ).
