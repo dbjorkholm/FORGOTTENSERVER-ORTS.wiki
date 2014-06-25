@@ -11,6 +11,8 @@ BOATS:
 * FEATURE: kick command( like ciptibia, the boat captain will kick the player from the boat )( not yet implemented ).
 * FEATURE: Everything using metatables( not yet implemented ).
 * FEATURE: Boats are only for Premium Players( so, premium = true on stdModule.travel )( WIP ).
+* FEATURE: Npc voices( need to be take from Global Tibia )( not yet implemented ).
+* FEATURE: Npc real keywords( need to be take from Global Tibia )( not yet implemented ).
 
 
 
@@ -22,7 +24,7 @@ BOATS:
 
 * WRONG: NPC Captain Waverider only should travel player to Meriana if he does Eleonore quest( quest not yet implemented ), and should only travel to Nargor if he does Meriana Quest( quest not yet implemented ) ).
 
-* WRONG: NPC Sebastian need some quests to travel some people.
+* WRONG: NPC Sebastian need some quests to travel some people( actually he travels anyone ).
 
 FERRIES:
 
