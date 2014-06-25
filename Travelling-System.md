@@ -22,6 +22,8 @@ BOATS:
 
 * WRONG: NPC Captain Waverider only should travel player to Meriana if he does Eleonore quest( quest not yet implemented ), and should only travel to Nargor if he does Meriana Quest( quest not yet implemented ) ).
 
+* WRONG: NPC Sebastian need some quests to travel some people.
+
 FERRIES:
 
 * MISSING: Buddel should be random and take the dwarven ring, actually he is like any travel npc, without any RPG.
