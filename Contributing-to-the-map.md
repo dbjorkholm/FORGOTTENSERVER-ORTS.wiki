@@ -1,6 +1,6 @@
 **If you want to edit the map, here some rules to report your status:**
 
-- Report your status here [Map Edit Status](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/issues/447).
+- Report your status at [Map Edit Status](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/issues/447).
 - Post a Checkbox |- [X] Working now on map| which you can click when you want work on it.
 - Check if another user already has an X in his controllbox.
 - If nobody has one, you can check your box and start editing the map.
