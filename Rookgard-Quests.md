@@ -1,6 +1,7 @@
 ## Normal Rookgard Quests
 | Quest | Page | Status |
 | --- | --- | --- |
+| <a href="http://tibia.wikia.com/wiki/Bear_Room_Quest" target="_blank">Bear Room Quest (new tab)</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Bear-Room-Quest) | ~~Status~~ |
 | [Bear Room Quest](http://tibia.wikia.com/wiki/Bear_Room_Quest) | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Bear-Room-Quest) | ~~Status~~ |
 | [Captain Iglues Treasure Quest](http://tibia.wikia.com/wiki/Captain_Iglues_Treasure_Quest) | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Captain-Iglues-Treasure-Quest) | ~~Status~~ |
 | [Child of Destiny Quest](http://tibia.wikia.com/wiki/Child_of_Destiny_Quest) | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Child-of-Destiny-Quest) | ~~Status~~ |
