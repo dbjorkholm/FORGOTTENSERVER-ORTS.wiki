@@ -23,7 +23,7 @@
 
 ### Rookgard Exchange Quests
 | Quest | Page | Status |
-| --- | --- | --- |
+| --- | --- | :---: |
 | [Pick Quest](http://tibia.wikia.com/wiki/Pick_Quest) | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Pick-Quest) | ![unchanged](http://i.imgur.com/sFAl1bS.png "Status not adjusted") |
 | [Present Quest](http://tibia.wikia.com/wiki/Present_Quest) | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Present-Quest) | ![unchanged](http://i.imgur.com/sFAl1bS.png "Status not adjusted") |
 | [Short Sword Quest](http://tibia.wikia.com/wiki/Short_Sword_Quest) | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Short-Sword-Quest) | ![unchanged](http://i.imgur.com/sFAl1bS.png "Status not adjusted") |
@@ -33,6 +33,6 @@
 
 ### Rookgard Outfit Quests
 | Quest | Page | Status |
-| --- | --- | --- |
+| --- | --- | :---: |
 | [Citizen Outfits Quest on Rook](http://tibia.wikia.com/wiki/Citizen_Outfits_Quest_on_Rook) | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Citizen-Outfits-Quest-on-Rook) | ![unchanged](http://i.imgur.com/sFAl1bS.png "Status not adjusted") |
 | [Druid Outfits Quest on Rook](http://tibia.wikia.com/wiki/Druid_Outfits_Quest_on_Rook) | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Druid-Outfits-Quest-on-Rook) | ![unchanged](http://i.imgur.com/sFAl1bS.png "Status not adjusted") |
