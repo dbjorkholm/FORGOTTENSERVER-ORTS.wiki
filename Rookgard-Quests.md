@@ -3,6 +3,12 @@
 - [Rookgard Exchange Quests](#rookgard-exchange-quests)
 - [Rookgard Outfit Quests](#rookgard-outfit-quests)
 
+### Status Keys
+* ![not implemented](http://i.imgur.com/xbo1FNt.png "not implemented") 'not implemented'
+* ![wip](http://i.imgur.com/OzYndnp.png "work in progress") 'work in progress'
+* ![completed](http://i.imgur.com/P2iCaA4.png "completed") 'completed'
+* ![not adjusted](http://i.imgur.com/sFAl1bS.png "Status not adjusted") 'no status assigned'
+
 ### Rookgard Quests
 | Quest | Page | Status |
 | --- | --- | :---: |
