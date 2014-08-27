@@ -214,7 +214,7 @@
 | <a href="http://tibia.wikia.com/wiki/Waterskin_of_Mead_Quest" target="_blank">Waterskin of Mead Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Waterskin-of-Mead-Quest) | ![completed](http://i.imgur.com/Kk2rGol.png "completed") |
 | <a href="http://tibia.wikia.com/wiki/Wedding_Ring_Quest" target="_blank">Wedding Ring Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Wedding-Ring-Quest) | ![completed](http://i.imgur.com/Kk2rGol.png "completed") |
 | <a href="http://tibia.wikia.com/wiki/White_Pearl_Quest" target="_blank">White Pearl Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/White-Pearl-Quest) | ![completed](http://i.imgur.com/Kk2rGol.png "completed") |
-| <a href="http://tibia.wikia.com/wiki/Wrath_of_the_Emperor_Quest" target="_blank">Wrath of the Emperor Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Wrath-of-the-Emperor-Quest) | ![Not adjusted](http://i.imgur.com/sFAl1bS.png "completed") |
+| <a href="http://tibia.wikia.com/wiki/Wrath_of_the_Emperor_Quest" target="_blank">Wrath of the Emperor Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Wrath-of-the-Emperor-Quest) | ![completed](http://i.imgur.com/Kk2rGol.png "completed") |
 
 ### Mainland Exchange Quests
 | Quest | Page | Status |
