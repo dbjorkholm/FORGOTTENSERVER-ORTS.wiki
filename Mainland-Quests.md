@@ -7,6 +7,7 @@
 * ![not implemented](http://i.imgur.com/xbo1FNt.png "not implemented") 'not implemented'
 * ![wip](http://i.imgur.com/OzYndnp.png "work in progress") 'work in progress'
 * ![completed](http://i.imgur.com/P2iCaA4.png "completed") 'completed'
+* ![flawless](http://i.imgur.com/camJwdD.png "flawless") 'flawless'
 * ![not adjusted](http://i.imgur.com/sFAl1bS.png "Status not adjusted") 'no status assigned'
 
 ### Mainland Quests
@@ -229,7 +230,7 @@
 | Quest | Page | Status |
 | --- | --- | :---: |
 | <a href="http://tibia.wikia.com/wiki/Barbarian_Outfits_Quest" target="_blank">Barbarian Outfits Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Barbarian-Outfits-Quest) | ![completed](http://i.imgur.com/Kk2rGol.png "completed") |
-| <a href="http://tibia.wikia.com/wiki/Citizen_Outfits_Quest" target="_blank">Citizen Outfits Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Citizen-Outfits-Quest) | ![completed](http://i.imgur.com/Kk2rGol.png "completed") |
+| <a href="http://tibia.wikia.com/wiki/Citizen_Outfits_Quest" target="_blank">Citizen Outfits Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Citizen-Outfits-Quest) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
 | <a href="http://tibia.wikia.com/wiki/Druid_Outfits_Quest" target="_blank">Druid Outfits Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Druid-Outfits-Quest) | ![completed](http://i.imgur.com/Kk2rGol.png "completed") |
 | <a href="http://tibia.wikia.com/wiki/Hunter_Outfits_Quest" target="_blank">Hunter Outfits Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Hunter-Outfits-Quest) | ![completed](http://i.imgur.com/Kk2rGol.png "completed") |
 | <a href="http://tibia.wikia.com/wiki/Knight_Outfits_Quest" target="_blank">Knight Outfits Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Knight-Outfits-Quest) | ![completed](http://i.imgur.com/Kk2rGol.png "completed") |
