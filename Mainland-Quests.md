@@ -230,7 +230,7 @@
 | Quest | Page | Status |
 | --- | --- | :---: |
 | <a href="http://tibia.wikia.com/wiki/Barbarian_Outfits_Quest" target="_blank">Barbarian Outfits Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Barbarian-Outfits-Quest) | ![completed](http://i.imgur.com/Kk2rGol.png "completed") |
-| <a href="http://tibia.wikia.com/wiki/Citizen_Outfits_Quest" target="_blank">Citizen Outfits Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Citizen-Outfits-Quest) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
+| <a href="http://tibia.wikia.com/wiki/Citizen_Outfits_Quest" target="_blank">Citizen Outfits Quest</a> | [_view_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Citizen-Outfits-Quest) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
 | <a href="http://tibia.wikia.com/wiki/Druid_Outfits_Quest" target="_blank">Druid Outfits Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Druid-Outfits-Quest) | ![completed](http://i.imgur.com/Kk2rGol.png "completed") |
 | <a href="http://tibia.wikia.com/wiki/Hunter_Outfits_Quest" target="_blank">Hunter Outfits Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Hunter-Outfits-Quest) | ![completed](http://i.imgur.com/Kk2rGol.png "completed") |
 | <a href="http://tibia.wikia.com/wiki/Knight_Outfits_Quest" target="_blank">Knight Outfits Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Knight-Outfits-Quest) | ![completed](http://i.imgur.com/Kk2rGol.png "completed") |
