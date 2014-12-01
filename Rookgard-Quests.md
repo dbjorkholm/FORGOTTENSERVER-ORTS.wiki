@@ -12,8 +12,9 @@
 ### Rookgard Quests
 | Quest | Page | Status |
 | --- | --- | :---: |
-| <a href="http://tibia.wikia.com/wiki/Bear_Room_Quest" target="_blank">Bear Room Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Bear-Room-Quest) | ![Not adjusted](http://i.imgur.com/sFAl1bS.png "Status not adjusted") |
-| <a href="http://tibia.wikia.com/wiki/Captain_Iglues_Treasure_Quest" target="_blank">Captain Iglues Treasure Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Captain-Iglues-Treasure-Quest) | ![Not adjusted](http://i.imgur.com/sFAl1bS.png "Status not adjusted") |
+| Hyacinth's Brown Mushrooms (5) | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Hyacinths-Brown-Mushrooms) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
+| <a href="http://tibia.wikia.com/wiki/Bear_Room_Quest" target="_blank">Bear Room Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Bear-Room-Quest) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
+| <a href="http://tibia.wikia.com/wiki/Captain_Iglues_Treasure_Quest" target="_blank">Captain Iglues Treasure Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Captain-Iglues-Treasure-Quest) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
 | <a href="http://tibia.wikia.com/wiki/Child_of_Destiny_Quest" target="_blank">Child of Destiny Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Child-of-Destiny-Quest) | ![Not adjusted](http://i.imgur.com/sFAl1bS.png "Status not adjusted") |
 | <a href="http://tibia.wikia.com/wiki/Combat_Knife_Quest" target="_blank">Combat Knife Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Combat-Knife-Quest) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
 | <a href="http://tibia.wikia.com/wiki/Doublet_Quest" target="_blank">Doublet Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Doublet-Quest) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
