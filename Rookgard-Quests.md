@@ -12,6 +12,7 @@
 ### Rookgard Quests
 | Quest | Page | Status |
 | --- | --- | :---: |
+| Student Book Quest | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Student-Book-Quest) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
 | Hyacinth's Brown Mushrooms (5) | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Hyacinths-Brown-Mushrooms) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
 | <a href="http://tibia.wikia.com/wiki/Bear_Room_Quest" target="_blank">Bear Room Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Bear-Room-Quest) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
 | <a href="http://tibia.wikia.com/wiki/Captain_Iglues_Treasure_Quest" target="_blank">Captain Iglues Treasure Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Captain-Iglues-Treasure-Quest) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
