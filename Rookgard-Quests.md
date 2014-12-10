@@ -35,7 +35,7 @@
 | <a href="http://tibia.wikia.com/wiki/Present_Quest" target="_blank">Present Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Present-Quest) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
 | <a href="http://tibia.wikia.com/wiki/Short_Sword_Quest" target="_blank">Short Sword Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Short-Sword-Quest) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
 | <a href="http://tibia.wikia.com/wiki/Small_Health_Potion_Quest" target="_blank">Small Health Potion Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Small-Health-Potion-Quest) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
-| <a href="http://tibia.wikia.com/wiki/Studded_Legs_Quest" target="_blank">Studded Legs Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Studded-Legs-Quest) | ![Not adjusted](http://i.imgur.com/sFAl1bS.png "Status not adjusted") |
+| <a href="http://tibia.wikia.com/wiki/Studded_Legs_Quest" target="_blank">Studded Legs Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Studded-Legs-Quest) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
 | <a href="http://tibia.wikia.com/wiki/Studded_Shield_Quest" target="_blank">Studded Shield Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/Studded-Shield-Quest) | ![flawless](http://i.imgur.com/camJwdD.png "flawless") |
 
 ### Rookgard Outfit Quests
