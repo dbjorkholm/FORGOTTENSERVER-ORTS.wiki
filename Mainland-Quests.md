@@ -13,6 +13,7 @@
 ### Mainland Quests
 | Quest | Page | Status |
 | --- | --- | :---: |
+| Demona (Brown and Colored Map) in book cases | - | ![Not adjusted](http://i.imgur.com/sFAl1bS.png "Status not adjusted") |
 | <a href="http://tibia.wikia.com/wiki/A_Father%27s_Burden_Quest" target="_blank">A Father's Burden Quest</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/A-Father's-Burden-Quest) | ![Not adjusted](http://i.imgur.com/sFAl1bS.png "Status not adjusted") |
 | <a href="http://tibia.wikia.com/wiki/A_Piece_of_Cake" target="_blank">A Piece of Cake</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/A-Piece-of-Cake) | ![Not adjusted](http://i.imgur.com/sFAl1bS.png "Status not adjusted") |
 | <a href="http://tibia.wikia.com/wiki/A_Pirate%27s_Death_to_Me" target="_blank">A Pirate's Death to Me</a> | [_create_](https://github.com/PrinterLUA/FORGOTTENSERVER-ORTS/wiki/A-Pirate's-Death-to-Me) | ![Not adjusted](http://i.imgur.com/sFAl1bS.png "Status not adjusted") |
